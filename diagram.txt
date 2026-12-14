@@ -1,0 +1,13 @@
+Secure RFID Access with Encrypted Logs
+======================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | RC522 (SPI)     | --> |      ESP32        | --> | Signed JSON -> C |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
