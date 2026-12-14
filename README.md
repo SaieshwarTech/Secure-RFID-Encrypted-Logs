@@ -6,9 +6,9 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure RFID Access with Encrypted Logs
+> Secure ESP32-based embedded system demonstrating practical IoT security.
 
-An **ESP32 IoT security** project focused on secure embedded design.
+An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
@@ -26,17 +26,17 @@ Secure-by-design embedded firmware: integrity, authentication and tamper-evidenc
 
 ```mermaid
 flowchart LR
-    A["Sensor<br/>(Input)"] --> B["ESP32<br/>(Controller)"]
-    B --> C["Secure Output<br/>(Output)"]
-    B --> D["Wi-Fi / TLS / MQTT"]
-    D --> E["Backend (Node/Express)"]
-    E --> F[("MongoDB")]
-    F --> G["Dashboard"]
+    A[Input: RC522 SPI] --> B[Controller: ESP32]
+    B --> C[Output: Signed / encrypted telemetry]
+    B --> D[Wi-Fi, TLS, MQTT]
+    D --> E[Backend: Node + Express]
+    E --> F[(MongoDB)]
+    F --> G[Dashboard]
 ```
 
 ## Project Structure
 ```
-01-Secure-RFID-Encrypted-Logs/
+Secure-RFID-Encrypted-Logs/
 ├── main.ino       # ESP32 starter firmware
 ├── diagram.txt    # ASCII block / wiring diagram
 └── README.md      # this file
