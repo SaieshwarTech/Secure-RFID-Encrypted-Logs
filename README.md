@@ -6,21 +6,21 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> ESP32 IoT security project (Arduino/C++): Secure ESP32-based embedded system demonstrating practical IoT security
+> ESP32 IoT security project (Arduino/C++): RFID access system that HMAC-signs every event so tampered/forged logs are detectable
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on log integrity, replay protection (nonce+timestamp), tamper-evident audit trail.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+RFID access system that HMAC-signs every event so tampered/forged logs are detectable.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+Log integrity, replay protection (nonce+timestamp), tamper-evident audit trail.
 
 ## Hardware
-`ESP32`
+`ESP32, RC522, RGB LED, buzzer`
 
 ## Architecture & Data Flow
 
@@ -54,12 +54,12 @@ Secure-RFID-Encrypted-Logs/
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
 ## Keywords
-Secure RFID Access with Encrypted Logs · ESP32 · ESP32 · Secure-by-design embedded firmware: integrity, authentication and tamper-evidence. · Arduino · C++ ·
+Secure RFID Access with Encrypted Logs · ESP32 · ESP32, RC522, RGB LED, buzzer · Log integrity, replay protection (nonce+timestamp), tamper-evident audit trail. · Arduino · C++ ·
 IoT security · embedded systems · hardware security · firmware · cybersecurity ·
 Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
 
 ## Topics
-`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rfid` `encryption` `tamper-detection` `authentication` `secure` `encrypted`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rfid` `rc522` `ble` `hmac` `encryption` `tamper-detection`
 
 ---
 

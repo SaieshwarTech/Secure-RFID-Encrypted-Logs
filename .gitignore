@@ -6,3 +6,6 @@ build/
 .pio/
 .vscode/
 *.o
+
+# Local generator source snapshot (not part of the project)
+.source.md
